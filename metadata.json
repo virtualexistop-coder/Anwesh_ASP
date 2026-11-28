@@ -1,0 +1,8 @@
+{
+  "name": "Bumper Island",
+  "description": "Fast-paced 2D tropical island knockback arena against smart AI animal bots on a shrinking 8x8 grid.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
